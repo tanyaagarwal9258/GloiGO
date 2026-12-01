@@ -20,6 +20,9 @@ GloiGO aims to make transportation services more accessible, organized and effic
 
 ## 📸 Project Overview
 
+<img width="1600" height="900" alt="840fda46-ad6e-438a-8e88-5f2ccc211199" src="https://github.com/user-attachments/assets/fe31a07c-0e6c-494e-b2f4-41b0b27f3165" />
+
+
 ## 🎯 Project Objectives
 
 - Simplify the vehicle booking process.
